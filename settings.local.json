@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:/Users/ThinkPad/AppData/Local/Programs/Python/Python310/python.exe\" -u solve.py)"
+    ]
+  }
+}
